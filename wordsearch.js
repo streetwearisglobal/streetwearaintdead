@@ -124,3 +124,33 @@ resetBtn.addEventListener("click", () => {
     cells.forEach(c => c.classList.remove("found", "selecting"));
     document.querySelectorAll(".ws-word").forEach(w => w.classList.remove("found"));
 });
+const gridContainer = document.querySelector('.wordsearch-box'); // or your grid container ID/class
+
+if (gridContainer) {
+  // 1. Finger touches a letter (acts like mousedown)
+  gridContainer.addEventListener('touchstart', (e) => {
+    const touch = e.touches[0];
+    const target = document.elementFromPoint(touch.clientX, touch.clientY);
+    if (target) {
+      e.preventDefault();
+      target.dispatchEvent(new MouseEvent('mousedown', { bubbles: true }));
+    }
+  }, { passive: false });
+
+  // 2. Finger drags across letters (acts like mousemove/mouseover)
+  gridContainer.addEventListener('touchmove', (e) => {
+    const touch = e.touches[0];
+    const target = document.elementFromPoint(touch.clientX, touch.clientY);
+    if (target) {
+      e.preventDefault();
+      target.dispatchEvent(new MouseEvent('mouseover', { bubbles: true }));
+      target.dispatchEvent(new MouseEvent('mousemove', { bubbles: true }));
+    }
+  }, { passive: false });
+
+  // 3. Finger lifts off screen (acts like mouseup)
+  window.addEventListener('touchend', () => {
+    window.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }));
+    document.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }));
+  });
+}
