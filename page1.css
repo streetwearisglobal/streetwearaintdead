@@ -22,7 +22,7 @@ height: 150px;
 border-radius: 50%
 object-fit cover;
 }
-.brick-bg{background-image: url(IMG/background2.jpg);
+.brick-bg{background-image: url(background2.jpg);
 background-repeat:no-repeat;
 background-size:cover;
 background-position: center;
@@ -67,9 +67,9 @@ max-width: fit-content;
 }
 header{text-align: center;
 padding: 20px;}
-.skate-bg {background-image: url(IMG/IMGSK2.jpg);
+.skate-bg {background-image: url(IMGSK2.jpg);
 background-size: cover;}
-body.page-two{background-image: url(IMG/background2.webp);
+body.page-two{background-image: url(background2.webp);
 background-size: cover;}
 .skate-track {
     position:relative;
