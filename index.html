@@ -113,7 +113,68 @@ background-attachment: fixed;
 min-height: 100vh;
 margin: 0;}}
              
-        
+    .ws-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+#ws-grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 3px;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #111;
+  padding: 6px;
+  border-radius: 8px;
+  touch-action: none; /* Prevents screen scrolling while dragging */
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.ws-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #F3EAD5;
+  color: #111;
+  font-weight: bold;
+  font-size: clamp(14px, 4vw, 20px);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.ws-cell.selecting {
+  background: #ffd166;
+}
+
+.ws-cell.found {
+  background: #4caf50;
+  color: #fff;
+}
+
+#ws-word-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 16px;
+  list-style: none;
+  padding: 15px 0;
+  margin: 0;
+  font-weight: bold;
+}
+
+#ws-word-list li.done {
+  text-decoration: line-through;
+  opacity: 0.5;
+  color: #4caf50;
+}
         </style>
         
         
