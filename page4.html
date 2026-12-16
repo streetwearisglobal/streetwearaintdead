@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>fashion is ART</title>
+        
+                 <style>
+            
+            @import url("https://use.typekit.net/ihg3ebf.css");
+        </style>  
+        <link rel="stylesheet" href="page1.css"/>
+         <style>
+        
+            body{
+                background-color: #222222;
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 30px;
+            }
+            
+            .wordsearch-box {
+                background-color: #F3EAD5;
+                color: black;
+                border: 3px solid #000000;
+                border-radius: 8px;
+                padding: 25px;
+                max-width: 480px;
+                width: 90%;
+                margin: 40px auto; 
+                text-align: center;
+                user-select: none;
+            }
+            
+            .ws-grid {
+                display: grid;
+                grid-template-columns: repeat(10, 38px);
+                gap: 2px;
+                justify-content: center;
+                margin: 20px auto;
+                background-color: black;
+                border: 3px solid #000000;
+                width: fit-content;
+            }
+            
+            .ws-cell {
+                width: 38px;
+                height: 38px;
+                background-color: white;
+                color: black;
+                font-weight: bold;
+                font-size: 18px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                cursor: pointer;
+            }
+            
+            /* Highlight while dragging across letters*/
+           
+            
+            /* Locked green highlight when a word is found*/
+            .ws-cell.found{
+                background-color: #c8f7c5;
+            }
+             
+              .ws-cell.selecting {
+                background-color: #fff3c4;
+            }
+            
+            .ws-wordbank {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 8px;
+                margin-bottom: 20px;
+            }
+            
+            .ws-word {
+                background-color: black;
+                color: #F3EAD5;
+                padding: 6px; 12px;
+                border-radius: 4px;
+                font-weight: bold;
+                font-size: 13px;
+                letter-spacing: 1px;
+            }
+            
+            .ws-word.found {
+                text-decoration: line-through;
+                opacity: 0.4;
+            }
+            
+            .ws-btn {
+                background-color: black;
+                color: #F3EAD5;
+                border: 2px solid #000000;
+                padding: 10px 20px;
+                font-weight: bold;
+                cursor: pointer;
+            }
+            
+            .ws-btn:hover {
+                background-color: #F3EAD5;
+                color: black;
+            }
+             .virgilye-bg {background-image: url(IMG/kanye-virgil.gif);
+             background-repeat:no-repeat;
+background-size:cover;
+background-position: center;
+background-attachment: fixed;
+min-height: 100vh;
+margin: 0;}}
+             
+        
+        </style>
+        
+        
+        
+    </head>
+    <body class="virgilye-bg">
+        <nav class="nav-links">
+    <a href="homepage.html"> CREATIVITY </a>
+    <a href="page1.html"> SELF-EXPRESSION </a>
+    <a href="page2.html">SOCIABILITY</a>
+    <a href="page3.html">COMMUNITY</a>
+        </nav>
+        
+        
+        
+        
+        
+        
+        
+    <div class="wordsearch-box">
+    <h2>Streetwear Word Search</h2>
+    <p class="ws-instructions">Click and drag across letters to find the hidden words.</p>
+
+    <!-- All 100 letters written directly in HTML so they ALWAYS appear -->
+    <div id="ws-grid" class="ws-grid">
+      <div class="ws-cell">S</div><div class="ws-cell">T</div><div class="ws-cell">R</div><div class="ws-cell">E</div><div class="ws-cell">E</div><div class="ws-cell">T</div><div class="ws-cell">W</div><div class="ws-cell">E</div><div class="ws-cell">A</div><div class="ws-cell">R</div>
+      <div class="ws-cell">K</div><div class="ws-cell">H</div><div class="ws-cell">O</div><div class="ws-cell">O</div><div class="ws-cell">D</div><div class="ws-cell">I</div><div class="ws-cell">E</div><div class="ws-cell">Z</div><div class="ws-cell">X</div><div class="ws-cell">P</div>
+      <div class="ws-cell">A</div><div class="ws-cell">D</div><div class="ws-cell">E</div><div class="ws-cell">N</div><div class="ws-cell">I</div><div class="ws-cell">M</div><div class="ws-cell">Q</div><div class="ws-cell">I</div><div class="ws-cell">L</div><div class="ws-cell">M</div>
+      <div class="ws-cell">T</div><div class="ws-cell">B</div><div class="ws-cell">O</div><div class="ws-cell">L</div><div class="ws-cell">L</div><div class="ws-cell">I</div><div class="ws-cell">E</div><div class="ws-cell">N</div><div class="ws-cell">V</div><div class="ws-cell">K</div>
+      <div class="ws-cell">E</div><div class="ws-cell">C</div><div class="ws-cell">D</div><div class="ws-cell">R</div><div class="ws-cell">O</div><div class="ws-cell">P</div><div class="ws-cell">W</div><div class="ws-cell">E</div><div class="ws-cell">Y</div><div class="ws-cell">J</div>
+      <div class="ws-cell">S</div><div class="ws-cell">N</div><div class="ws-cell">E</div><div class="ws-cell">A</div><div class="ws-cell">K</div><div class="ws-cell">E</div><div class="ws-cell">R</div><div class="ws-cell">T</div><div class="ws-cell">U</div><div class="ws-cell">G</div>
+      <div class="ws-cell">F</div><div class="ws-cell">H</div><div class="ws-cell">J</div><div class="ws-cell">K</div><div class="ws-cell">L</div><div class="ws-cell">M</div><div class="ws-cell">N</div><div class="ws-cell">B</div><div class="ws-cell">V</div><div class="ws-cell">C</div>
+      <div class="ws-cell">Q</div><div class="ws-cell">W</div><div class="ws-cell">E</div><div class="ws-cell">R</div><div class="ws-cell">T</div><div class="ws-cell">Y</div><div class="ws-cell">U</div><div class="ws-cell">I</div><div class="ws-cell">O</div><div class="ws-cell">P</div>
+      <div class="ws-cell">A</div><div class="ws-cell">S</div><div class="ws-cell">D</div><div class="ws-cell">F</div><div class="ws-cell">G</div><div class="ws-cell">H</div><div class="ws-cell">J</div><div class="ws-cell">K</div><div class="ws-cell">L</div><div class="ws-cell">Z</div>
+      <div class="ws-cell">X</div><div class="ws-cell">C</div><div class="ws-cell">V</div><div class="ws-cell">B</div><div class="ws-cell">N</div><div class="ws-cell">M</div><div class="ws-cell">Q</div><div class="ws-cell">W</div><div class="ws-cell">E</div><div class="ws-cell">R</div>
+    </div>
+
+    <!-- Word Bank written directly in HTML -->
+    <div id="ws-wordbank" class="ws-wordbank">
+      <span class="ws-word" id="word-STREETWEAR">STREETWEAR</span>
+      <span class="ws-word" id="word-HOODIE">HOODIE</span>
+      <span class="ws-word" id="word-DENIM">DENIM</span>
+      <span class="ws-word" id="word-SKATE">SKATE</span>
+      <span class="ws-word" id="word-OLLIE">OLLIE</span>
+      <span class="ws-word" id="word-DROP">DROP</span>
+      <span class="ws-word" id="word-SNEAKER">SNEAKER</span>
+      <span class="ws-word" id="word-ZINE">ZINE</span>
+    </div>
+
+    <button type="button" id="ws-reset" class="ws-btn">Reset Puzzle</button>
+    <p id="ws-status"></p>
+  </div>
+
+  <!-- External JS file so Phoenix Code Live Preview executes it cleanly -->
+  <script src="wordsearch.js"></script>
+
+     <div class="skate-track">
+       <img src="IMG/animated.png.webp" alt="Animated Skateborder" class="skater">
+        
+        
+        
+        </div>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    </body>
+</html>

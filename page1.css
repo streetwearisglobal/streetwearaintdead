@@ -1,0 +1,160 @@
+.title {
+    color: #ff1492;
+}
+.side-by-side{display: flex; align-items: center;
+gap:30px;
+max-width: 1400px;
+margin: 40px auto;
+padding: 0 20px;}
+.side-by-side img{width: 380px;
+height:auto;
+flex-shrink: 0;
+border-radius: 6px}
+.side-by-side img {width: 380px;
+height: auto;
+flex-shrink: 0;
+border-radius: 6px;}
+.circle-top-right{position: absolute;
+top:20px;
+right:20px;
+width: 150px;
+height: 150px;
+border-radius: 50%
+object-fit cover;
+}
+.brick-bg{background-image: url(IMG/background2.jpg);
+background-repeat:no-repeat;
+background-size:cover;
+background-position: center;
+background-attachment: fixed;
+min-height: 100vh;
+margin: 0;}
+.text-box {background-color: #d7065b;
+padding: 25px;
+border-radius: 8px;
+max-width: 700px;
+margin: 20px auto;}
+.nav-links {display: flex;
+justify-content: center;
+gap: 20px;
+margin: 20px 0;}
+.nav-links a {text-decoration: none;
+color:#ff1492;
+background-color: #609d9f;
+padding: 10px 18px;
+font-weight: bold;
+letter-spacing: 1px;
+border: 2px solid  #ff1492;
+transition: all 0.25s ease;
+}
+.nav-links a:hover {background-color: black;
+color: #ff1492;
+transform: transtranslateY(-3px);
+box-shadow: 4px 4px #609d9f;}
+.bottom-center-img{display: block;
+margin: 40px auto 20px auto;
+width: 1390px;
+height: auto;
+border-radius: 6px;}
+h1 {text-align: center; 
+margin: 20px auto;
+color: deeppink;
+text-shadow: 3px 3px #609d9f;
+background-color: black;
+padding: 15px 30px;
+border-radius: 8px;
+max-width: fit-content;
+}
+header{text-align: center;
+padding: 20px;}
+.skate-bg {background-image: url(IMG/IMGSK2.jpg);
+background-size: cover;}
+body.page-two{background-image: url(IMG/background2.webp);
+background-size: cover;}
+.skate-track {
+    position:relative;
+    width: 100%;
+    height: 160px;
+    overflow: hidden; /* Hides the skater cleanly before entering and after exiting*/
+    border-bottom: 4px solid; /* Optiional ground/curb line*/
+}
+/* Moves the skater across the screen and adds a gentle bounce*/
+.skater {
+  position: absolute;
+    bottom: 0; 
+    left: -150px; /* Starts just off the left edge*/
+    width: 120px;
+    height: auto;
+    animation:
+        skateAcross 6s linear infinite,
+        ollieBounce 1.5s ease-in-out infinite;
+}
+/* Horizontal ride from left to right*/
+@keyframes skateAcross{
+    0% {
+        left: -150px;
+    }
+    100% {
+        left: 100%;
+    }
+}
+/* Subtle pop/ollie jump motion while riding*/
+@keyframes ollieBounce {
+    0%, 70%, 100%{
+        transform: translateY(0) rotate(0deg);
+    }
+    85%{
+        transform: translateY(-35px) rotate(-12deg); /*Pops upward and tilts*/
+    }
+}
+h1 {
+    font-family: "cc-schools-out-solid", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+h2, .nav-links a {
+    font-family: "cc-schools-out-solid", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.quote-box {
+  background-color: #ffffff;
+    color: #000000;
+        width: 50px;
+        height: 50px;
+        padding: 15px 25px;
+        margin: 20px auto;
+        border-radius: 12px;
+        
+    
+}
+.notebook-box {
+    position: relative;
+    background-color: #F3EAD5;
+    color: #000000;
+    max-width: 520px;
+    margin: 40px auto;
+    padding: 35px 30px 35px 55px; /* Extra left padding so text stays clear of the red margin line*/
+    
+    /* Blue horizontal notebook lines + verical pink/red margin line */
+    background-image: 
+        linear-gradient(90deg, transparent 42px, #e05a7a 42px, #e05a7a 44px, transparent 44px),
+        repeating-linear-gradient(transparent, transparent 27px, #9eb8d9 28px);
+    line-height: 28px; /* Matches the line spacing so text sits right on the ruled lines*/
+    
+    /* Jagged ripped-paper top and bottom edges*/
+    clip-path: polygon(
+      0% 4%, 5% 0%, 10% 5%, 16% 1%, 22% 4%, 28% 0%, 34% 5%, 40% 1%, 46% 4%, 52% 0%,
+    58% 5%, 64% 1%, 70% 4%, 76% 0%, 82% 5%, 88% 1%, 94% 4%, 100% 0%,
+    100% 96%, 95% 100%, 89% 95%, 83% 99%, 77% 96%, 71% 100%, 65% 95%, 59% 99%,
+    53% 96%, 47% 100%, 41% 95%, 35% 99%, 29% 96%, 23% 100%, 17% 95%, 11% 99%, 5% 96%, 0% 100% 
+    
+    );
+    
+    transform: rotate(-1deg); /* Subtle zine-style tilt*/
+    
+}
+.notebook-box p {
+    margin: 0;
+}
+
