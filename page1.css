@@ -187,3 +187,26 @@ h2, .nav-links a {
     padding: 10px;
   }
 }
+/* Add this to your existing grid/box rules */
+.wordsearch-box, #wordsearch-grid {
+  touch-action: none;      /* Stops the phone screen from scrolling while dragging */
+  user-select: none;       /* Prevents native iOS/Android text copy popups */
+  -webkit-user-select: none;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Shrink cells on mobile so the 10x10 grid fits a phone screen */
+@media screen and (max-width: 600px) {
+  .wordsearch-box {
+    width: 95vw !important;
+    padding: 8px !important;
+  }
+
+  /* Adjust selector below if your grid cells use a different class or <td> */
+  .cell, .grid-cell, #wordsearch-grid td {
+    width: 28px !important;
+    height: 28px !important;
+    font-size: 14px !important;
+  }
+}
