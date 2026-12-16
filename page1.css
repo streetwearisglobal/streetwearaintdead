@@ -157,4 +157,33 @@ h2, .nav-links a {
 .notebook-box p {
     margin: 0;
 }
+/* Mobile Mode Adjustments */
+@media screen and (max-width: 768px) {
+  /* Force all images to fit inside the phone screen width */
+  img {
+    max-width: 100% !important;
+    height: auto !important;
+  }
 
+  /* Stack side-by-side containers vertically */
+  .container, .row, .columns {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    width: 100% !important;
+  }
+
+  /* Keep navigation buttons neatly wrapped on small screens */
+  nav, .nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  /* Prevent horizontal side-scrolling */
+  body {
+    overflow-x: hidden;
+    padding: 10px;
+  }
+}
